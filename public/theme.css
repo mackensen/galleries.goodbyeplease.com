@@ -57,7 +57,7 @@ footer {
   margin-top: 3em;
 }
 footer a {
-  color: #17baef;
+  color: #00537E;
   text-decoration: underline;
   text-decoration-skip-ink: auto;
 }
@@ -164,7 +164,7 @@ nav.pagination a {
   margin-bottom: 2em;
 }
 #album-description a {
-  color: blue;
+  color: #00537E;
   text-decoration: underline;
 }
 #album-description i,
