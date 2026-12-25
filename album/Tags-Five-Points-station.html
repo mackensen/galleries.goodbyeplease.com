@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, user-scalable=no" name="viewport"/>
+<title>Photos - Five Points station</title>
+<link href="../public/lightgallery/css/lightgallery.css" rel="stylesheet"/>
+<link href="../public/videojs/video-js.min.css" rel="stylesheet"/>
+<link href="../public/lightgallery/css/lg-exif.min.css" rel="stylesheet"/>
+<link href="../public/core.css" rel="stylesheet"/>
+<link href="../public/theme.css" rel="stylesheet"/>
+</head>
+<body>
+<div id="container">
+<!--
+        Gallery title
+      -->
+<header>
+<h1><a href="../index.html">Photos</a></h1>
+</header>
+<!--
+        Breadcrumbs of parent albums
+      -->
+<nav class="breadcrumbs">
+<a class="breadcrumb-item" href="../index.html">Home</a> / <a class="breadcrumb-item" href="../album/Tags.html">Tags</a> / <a class="breadcrumb-item" href="../album/Tags-Five-Points-station.html">Five Points station</a>
+</nav>
+<!--
+        Album description, if any
+      -->
+<div id="album-description"></div>
+<!--
+        Nested albums, if any
+      -->
+<div id="albums">
+</div>
+<!--
+        All photos and videos
+      -->
+<ul class="clearfix" id="media">
+<li data-datetimeoriginal="2024:09:25 13:05:20" data-download-url="../media/original/2024%20Albuquerque-Atlanta/Five%20Points%20platform.jpg" data-exposuretime="1/30" data-filename="Five Points platform.jpg" data-fnumber="1.9" data-focallength="5.4 mm" data-gpsaltitude="268.7 m" data-gpslatitude="33.753833" data-gpslatituderef="North" data-gpslongitude="84.391672" data-gpslongituderef="West" data-isospeedratings="66" data-lens="" data-make="Google" data-model="Pixel 8a" data-src="../media/large/2024%20Albuquerque-Atlanta/Five%20Points%20platform.jpg" data-sub-html="Platform at Five Points station">
+<a href="../media/original/2024%20Albuquerque-Atlanta/Five%20Points%20platform.jpg">
+<img alt="Five Points platform.jpg" height="120" src="../media/thumbs/2024%20Albuquerque-Atlanta/Five%20Points%20platform.jpg" width="120"/>
+</a>
+</li>
+<li data-datetimeoriginal="2024:09:25 13:05:57" data-download-url="../media/original/2024%20Albuquerque-Atlanta/Five%20Points%20gates.jpg" data-exposuretime="1/40" data-filename="Five Points gates.jpg" data-fnumber="1.9" data-focallength="5.4 mm" data-gpsaltitude="270.98 m" data-gpslatitude="33.753814" data-gpslatituderef="North" data-gpslongitude="84.391631" data-gpslongituderef="West" data-isospeedratings="240" data-lens="" data-make="Google" data-model="Pixel 8a" data-src="../media/large/2024%20Albuquerque-Atlanta/Five%20Points%20gates.jpg" data-sub-html="Exit gates at Five Points station">
+<a href="../media/original/2024%20Albuquerque-Atlanta/Five%20Points%20gates.jpg">
+<img alt="Five Points gates.jpg" height="120" src="../media/thumbs/2024%20Albuquerque-Atlanta/Five%20Points%20gates.jpg" width="120"/>
+</a>
+</li> </ul>
+<!--
+        Pagination
+      -->
+<!--
+        Zip file link
+      -->
+<!--
+        Comments
+      -->
+<div id="graphcomment"></div>
+<script type="text/javascript">
+    
+        /* - - - CONFIGURATION VARIABLES - - - */
+    
+        var __semio__params = {
+          graphcommentId: "Goodbye-Please", // make sure the id is yours
+    
+          behaviour: {
+            // HIGHLY RECOMMENDED
+            //  uid: "...", // uniq identifer for the comments thread on your page (ex: your page id)
+          },
+    
+          // configure your variables here
+    
+        }
+    
+        /* - - - DON'T EDIT BELOW THIS LINE - - - */
+    
+        function __semio__onload() {
+          __semio__gc_graphlogin(__semio__params)
+        }
+    
+    
+        (function() {
+          var gc = document.createElement('script'); gc.type = 'text/javascript'; gc.async = true;
+          gc.onload = __semio__onload; gc.defer = true; gc.src = 'https://integration.graphcomment.com/gc_graphlogin.js?' + Date.now();
+          (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(gc);
+        })();
+        
+    
+      </script>
+<!--
+        Optional footer
+      -->
+<footer>
+<ul>
+<li>© 2026 Charles Fulton</li>
+<li><a href="https://blog.goodbyeplease.com">Blog</a></li>
+<li><a href="https://higheredweb.social/@mackensen" rel="me">Find me on Mastodon</a></li>
+</ul>
+</footer>
+</div>
+<!-- Video loader -->
+<div id="videos">
+</div>
+<!-- jQuery -->
+<script src="../public/jquery.min.js"></script>
+<!-- VideoJS -->
+<script src="../public/videojs/video.min.js"></script>
+<!-- LightGallery -->
+<script src="../public/lightgallery/js/lightgallery-all.min.js"></script>
+<script src="../public/lightgallery/js/lg-exif.min.js"></script>
+<script>
+      $(document).ready(function() {
+        $("#media").lightGallery({
+          thumbWidth: 80,
+          controls: true,
+          loop : false,
+          download: true,
+          counter: true,
+          videojs: true,
+          fullScreen: true,
+          zoom: true
+        });
+      });
+    </script>
+</body>
+</html>
